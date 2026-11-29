@@ -70,6 +70,14 @@ Use the **Auction Sniper** keybind to start or stop monitoring. Set or change th
 
 **[Download Auction Sniper v1.0.0](downloads/auction_sniper-1.0.0.jar)**
 
+## Source
+
+Browse the [reconstructed Java source](src/main/java/com/auctionsniper/) and [Gradle build files](build.gradle).
+
+The Java sources were reconstructed from the v1.0.0 JAR and remapped with Yarn. They may differ from the original source in formatting and comments; the original Gradle build files were not included in the JAR, so the build configuration here was recreated from its metadata.
+
+To build the mod, use JDK 21 or later and run `.\gradlew.bat build` on Windows or `./gradlew build` on macOS/Linux.
+
 ## Support and contributions
 
 - [Report a bug or request a feature](https://github.com/theantoshka111/donutsmp-auction-sniper/issues/new/choose)

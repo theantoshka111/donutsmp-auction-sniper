@@ -16,3 +16,7 @@ Include the Minecraft version, Fabric Loader and Fabric API versions, steps to r
 ## Pull requests
 
 Describe the change and how you checked it. Include the Minecraft, Fabric Loader, and Fabric API versions for compatibility-related changes. Update the README or other documentation when behavior, controls, or configuration changes.
+
+## Building
+
+Use JDK 21 or later and run `.\gradlew.bat build` on Windows or `./gradlew build` on macOS/Linux.
