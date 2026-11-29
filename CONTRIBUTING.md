@@ -15,6 +15,4 @@ Include the Minecraft version, Fabric Loader and Fabric API versions, steps to r
 
 ## Pull requests
 
-Describe the change and how you checked it. Update relevant documentation when behavior or configuration changes.
-
-This repository does not yet contain the mod implementation or build files, so build and test commands are not available yet. Once those files are added, include the exact validation command and its result in your pull request.
+Describe the change and how you checked it. Include the Minecraft, Fabric Loader, and Fabric API versions for compatibility-related changes. Update the README or other documentation when behavior, controls, or configuration changes.
