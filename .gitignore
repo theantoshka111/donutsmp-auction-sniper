@@ -1,0 +1,25 @@
+# Gradle and Fabric Loom
+.gradle/
+build/
+run/
+out/
+
+# Compiled output
+*.class
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and runtime data
+*.log
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db

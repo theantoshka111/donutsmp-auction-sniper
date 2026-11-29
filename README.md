@@ -2,10 +2,13 @@
 
 A Fabric mod that monitors the DonutSMP auction house, spots listings below your configured price threshold, and attempts to purchase them automatically.
 
+> [!NOTE]
+> The mod implementation and release `.jar` have not been added yet. This repository currently contains project documentation; the features below describe the intended behavior.
+
 > [!WARNING]
 > This mod automates in-game actions and may violate server rules. Use it only where permitted. You are responsible for any consequences, including account suspension or a permanent ban.
 
-## Features
+## Planned features
 
 - Monitors incoming auction listings in real time
 - Compares prices against a built-in item value database
@@ -14,7 +17,7 @@ A Fabric mod that monitors the DonutSMP auction house, spots listings below your
 - Limits spending per purchase and per day
 - Logs purchase activity in chat and to a local file
 
-## How it works
+## Intended operation
 
 1. The mod watches auction listings while you are connected.
 2. It compares each listing with the internal price database.
@@ -30,6 +33,8 @@ Market values and listing details may be inaccurate or change quickly. Review yo
 - Fabric API compatible with your Minecraft version
 
 ## Installation
+
+No release is available yet. These steps apply once a compatible mod `.jar` is published.
 
 1. Install [Fabric Loader](https://fabricmc.net/) for a supported Minecraft version.
 2. Install the matching [Fabric API](https://modrinth.com/mod/fabric-api).
@@ -92,7 +97,9 @@ This mod is provided as-is. By using it, you accept responsibility for any conse
 
 ## Contributing
 
-Contributions are welcome. When reporting an issue, include your Minecraft version, Fabric Loader and Fabric API versions, relevant configuration with personal information removed, and any useful log output.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidance. When reporting an issue, include your Minecraft version, Fabric Loader and Fabric API versions, relevant configuration with personal information removed, and useful log output.
+
+For responsible disclosure of security issues, see [SECURITY.md](SECURITY.md).
 
 ## License
 
