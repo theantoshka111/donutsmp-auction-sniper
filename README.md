@@ -3,7 +3,7 @@
 A Fabric mod that monitors the DonutSMP auction house, spots listings below your configured price threshold, and attempts to purchase them automatically.
 
 > [!NOTE]
-> The mod implementation and release `.jar` have not been added yet. This repository currently contains project documentation; the features below describe the intended behavior.
+> The mod's source code and build files have not been added yet. This repository currently contains project documentation and a compiled `.jar`; the features below describe the intended behavior.
 
 > [!WARNING]
 > This mod automates in-game actions and may violate server rules. Use it only where permitted. You are responsible for any consequences, including account suspension or a permanent ban.
@@ -103,4 +103,4 @@ For responsible disclosure of security issues, see [SECURITY.md](SECURITY.md).
 
 ## License
 
-No license has been specified yet. Add a license before distributing the project or accepting contributions; without one, others should not assume they have permission to reuse the code.
+This project is licensed under the [MIT License](LICENSE).
