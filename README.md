@@ -71,6 +71,8 @@ Use the **Auction Sniper** keybind to start or stop monitoring. Set or change th
 
 **[Download Auction Sniper v1.0.0](downloads/auction_sniper-1.0.0.jar)**
 
+![Release downloads](https://img.shields.io/github/downloads/theantoshka111/donutsmp-auction-sniper/v1.0.0/total.svg?label=downloads&style=for-the-badge)
+
 The badge counts downloads of the GitHub release asset; GitHub does not report how many people actually installed the mod.
 
 ## Source
