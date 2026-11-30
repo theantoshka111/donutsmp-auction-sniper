@@ -11,7 +11,6 @@
 <p align="center">
   <a href="https://github.com/theantoshka111/donutsmp-auction-sniper/releases/tag/v1.0.0"><img alt="View release and download v1.0.0" src="https://img.shields.io/badge/Download-v1.0.0-2ea44f?style=for-the-badge"></a>
   <a href="https://github.com/theantoshka111/donutsmp-auction-sniper/releases/tag/v1.0.0"><img alt="Total downloads: 182" src="https://img.shields.io/badge/total%20downloads-182-8a2be2?style=for-the-badge"></a>
-  <a href="https://github.com/theantoshka111/donutsmp-auction-sniper/releases/tag/v1.0.0"><img alt="GitHub release downloads" src="https://img.shields.io/github/downloads/theantoshka111/donutsmp-auction-sniper/v1.0.0/total.svg?label=GitHub%20downloads&style=for-the-badge"></a>
   <img alt="Minecraft 1.21.4" src="https://img.shields.io/badge/Minecraft-1.21.4-62a653?style=for-the-badge">
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge"></a>
 </p>
@@ -74,7 +73,7 @@ Use the **Auction Sniper** keybind to start or stop monitoring. Set or change th
 
 [![Total downloads: 182](https://img.shields.io/badge/total%20downloads-182-8a2be2?style=for-the-badge)](https://github.com/theantoshka111/donutsmp-auction-sniper/releases/tag/v1.0.0)
 
-The total downloads figure is manually maintained. The live GitHub badge counts downloads of the GitHub release asset.
+The total downloads figure is manually maintained.
 
 ## Source
 
